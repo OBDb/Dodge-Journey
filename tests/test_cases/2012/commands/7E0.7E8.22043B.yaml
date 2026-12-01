@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     JOURNEY_ODO: 120217.6
   response: 7E80562043B3953
+- expected_values:
+    JOURNEY_ODO: 120242.176
+  response: 7E80562043B3956
