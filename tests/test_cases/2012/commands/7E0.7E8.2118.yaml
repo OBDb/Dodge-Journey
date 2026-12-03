@@ -1,8 +1,11 @@
 command_id: 7E0.7E8.2118
 test_cases:
 - expected_values:
-    JOURNEY_ATF_T_V_2: 125.375
-  response: 7E80561181F5884
+    JOURNEY_ATF_T_V_2: 73.75
+  response: '7E8056118127082'
+- expected_values:
+    JOURNEY_ATF_T_V_2: 80.82812
+  response: '7E8056118143584'
 - expected_values:
     JOURNEY_ATF_T_V_2: 127.65625
   response: 7E80561181FEA84
@@ -13,14 +16,5 @@ test_cases:
     JOURNEY_ATF_T_V_2: 146.39062
   response: '7E8056118249904'
 - expected_values:
-    JOURNEY_ATF_T_V_2: 146.78125
-  response: 7E805611824B204
-- expected_values:
-    JOURNEY_ATF_T_V_2: 146.96875
-  response: 7E805611824BE04
-- expected_values:
     JOURNEY_ATF_T_V_2: 153.65625
   response: 7E8056118266A84
-- expected_values:
-    JOURNEY_ATF_T_V_2: 154.04688
-  response: '7E8056118268384'
