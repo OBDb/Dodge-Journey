@@ -4,5 +4,5 @@ test_cases:
     JOURNEY_FLI_INPUT: 47.45098
   response: '7E80462022779'
 - expected_values:
-    JOURNEY_FLI_INPUT: 61.17647
-  response: 7E8046202279C
+    JOURNEY_FLI_INPUT: 65.4902
+  response: 7E804620227A7
