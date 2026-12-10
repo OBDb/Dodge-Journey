@@ -10,8 +10,8 @@ test_cases:
     JOURNEY_ATF_T_V_2: 80.82812
   response: '7E8056118143584'
 - expected_values:
-    JOURNEY_ATF_T_V_2: 88.09375
-  response: '7E8056118160684'
+    JOURNEY_ATF_T_V_2: 132.0625
+  response: '7E8056118210484'
 - expected_values:
     JOURNEY_ATF_T_V_2: 144.10938
   response: '7E8056118240704'
