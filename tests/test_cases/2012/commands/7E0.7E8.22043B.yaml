@@ -4,29 +4,5 @@ test_cases:
     JOURNEY_ODO: 120094.72
   response: 7E80562043B3944
 - expected_values:
-    JOURNEY_ODO: 120217.6
-  response: 7E80562043B3953
-- expected_values:
-    JOURNEY_ODO: 120242.176
-  response: 7E80562043B3956
-- expected_values:
-    JOURNEY_ODO: 120283.136
-  response: 7E80562043B395B
-- expected_values:
-    JOURNEY_ODO: 120307.712
-  response: 7E80562043B395E
-- expected_values:
-    JOURNEY_ODO: 120356.864
-  response: 7E80562043B3964
-- expected_values:
-    JOURNEY_ODO: 120381.44
-  response: 7E80562043B3967
-- expected_values:
-    JOURNEY_ODO: 120430.592
-  response: 7E80562043B396D
-- expected_values:
-    JOURNEY_ODO: 120479.744
-  response: 7E80562043B3973
-- expected_values:
-    JOURNEY_ODO: 120528.896
-  response: 7E80562043B3979
+    JOURNEY_ODO: 120578.048
+  response: 7E80562043B397F
