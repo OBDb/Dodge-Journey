@@ -4,5 +4,5 @@ test_cases:
     JOURNEY_ODO: 120094.72
   response: 7E80562043B3944
 - expected_values:
-    JOURNEY_ODO: 120602.624
-  response: 7E80562043B3982
+    JOURNEY_ODO: 120627.2
+  response: 7E80562043B3985
