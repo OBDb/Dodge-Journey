@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.220227
 test_cases:
 - expected_values:
-    JOURNEY_FLI_INPUT: 47.45098
-  response: '7E80462022779'
+    JOURNEY_FLI_INPUT: 47.05882
+  response: '7E80462022778'
 - expected_values:
     JOURNEY_FLI_INPUT: 71.76471
   response: 7E804620227B7
