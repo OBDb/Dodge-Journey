@@ -1,8 +1,11 @@
 command_id: 7E0.7E8.2118
 test_cases:
 - expected_values:
-    JOURNEY_ATF_T_V_2: 73.75
-  response: '7E8056118127082'
+    JOURNEY_ATF_T_V_2: 66.29688
+  response: '7E8056118109382'
+- expected_values:
+    JOURNEY_ATF_T_V_2: 76.04688
+  response: '7E8056118130382'
 - expected_values:
     JOURNEY_ATF_T_V_2: 80.82812
   response: '7E8056118143584'
